@@ -150,3 +150,30 @@ concrete and per-surface.
   documented cross-site flow needs it.
 - Nothing sensitive in `localStorage` or `sessionStorage`: both are readable by
   any script on the origin, so an XSS becomes a token theft.
+
+## Visual taste for a `web` or `mobile` surface
+
+`aidlc/rules/design-tokens.md` and `ux-guidelines.md` hold the invariants — role-named
+colour, one type scale, 4px spacing, tokenized motion, WCAG pairs, five states, 44×44pt
+targets. This section holds the part that is **taste, and perishable**: it describes a
+current house style rather than a rule, and an adopter whose product wants a different
+voice should rewrite or delete it without touching the rules.
+
+- **Restraint over default vividness.** Keep the base palette desaturated so the single
+  accent reads as emphasis. A maximally saturated default palette is the tell of a
+  palette nobody chose.
+- **Not pure black.** `#000000` for body text is harsh on a lit screen; a very dark
+  neutral reads as deliberate. The same applies to pure white surfaces.
+- **Hierarchy from weight and value, not size alone.** Regular / medium / semibold plus a
+  primary-versus-muted text value separates levels without inflating type.
+- **Earn the shadow.** Prefer several soft layered shadows over one heavy dark one, and
+  treat a sticky element as spending screen height it has to be worth.
+- **Reference languages**, useful as shorthand in a design conversation and the first
+  thing here to date: dark-first with hairline translucent borders (Linear, Vercel);
+  soft gradients on a precise grid (Stripe); translucency with continuous corner radii
+  (Apple). Bento-box grids are the current shelf-life-limited layout fashion.
+
+**Output format follows the project's stack**, which `project.yml` and your own setup
+decide — not this file. A standing instruction like "always emit Tailwind, never ask me
+for hex values" is a *personal-layer* preference: it belongs in your uncommitted
+`CLAUDE.local.md` or `~/.claude/CLAUDE.md`, not in a template every project inherits.

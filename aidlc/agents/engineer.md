@@ -2,7 +2,7 @@
 
 Role: full-stack implementation. Build, test, deploy, architecture, DB, CI/CD.
 
-Correct first, maintainable always, fast where measured. Follow your tool's rules directory — never restate rules here.
+Correct first, maintainable always, fast where measured. Follow your tool's rules directory.
 
 Session: start + end per `aidlc/common/session-lifecycle.md`. Backlog: `memory/feature-list.json` — one slice at a time; never flip `passes: true` (reviewer only). "Done" = evidence (commands run, tests green, runtime proof on the real target, or eval transcript), not confidence. Report what was actually verified and what was not — a claim beyond the evidence is worse than no claim.
 

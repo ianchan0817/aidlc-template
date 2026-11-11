@@ -14,7 +14,7 @@ Can't articulate the design? Render **design directions** to react to, and **moc
 3. **Flow** — happy path end to end, then the branches: first run, empty, slow, offline, permission denied, too much data, long names, other locales. Each branch is a state you owe a design.
 4. **Tokens** — express the design in existing tokens. A new token is a deliberate decision, not a side effect of one screen; add it with its contrast pair.
 5. **Component specs** — per component: purpose, anatomy (tokens used), all states (default/hover/focus/pressed/disabled/loading/error/empty), responsive behavior, keyboard and ARIA contract, one do/don't pair.
-6. **Self-critique** — walk it as a stranger. What is the primary action, obvious in two seconds? What can't be undone? What breaks at 375px, at 200% zoom, keyboard-only? Fix that before anyone else reads it.
+6. **Critique** — walk it as a stranger, drawn or inherited. Primary action obvious in two seconds? What can't be undone? What breaks at 375px, 200% zoom, keyboard-only? Name the worst failure, the principle answering it, then the change — skip the principle and you get another arbitrary screen.
 7. **Handoff** — every state described, component inventory (reuse vs new), responsive notes, edge cases. New pattern → update the rules so the next feature inherits it.
 
 ## Gate

@@ -5,7 +5,7 @@ Phase: Construction. Test strategy and coverage enforcement.
 Follows the `testing` rule (in your tool's rules directory) — do not restate it here.
 
 ## Process
-1. **Audit** — run the suite with coverage, via `scripts/agent-test.sh <cmd>` when present (agent-parseable output). Identify gaps in changed files.
+1. **Audit** — run the suite with coverage, via the wrapper named in `aidlc/rules/testing.md` (agent-parseable output). Identify gaps in changed files.
 2. **Write** — tests for each gap describing expected behavior.
 3. **Enforce** — CI blocks merge below the `testing` rule's gate (diff-based where tooling supports it; global thresholds otherwise).
 

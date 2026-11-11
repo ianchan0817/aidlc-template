@@ -20,7 +20,7 @@ Every initiative passes through all three. Each phase has a human-approved gate 
 - `aidlc/inception/spec.md` — problem, use cases, RICE, acceptance criteria
 - `aidlc/inception/design.md` — UI/component specs (`project.yml` declares `web`/`mobile`)
 
-**Gate:** measurable success metric, ≥1 use case with acceptance criteria, explicit out-of-scope.
+**Gate:** stated in `aidlc/inception/spec.md`.
 
 ### Construction
 - `aidlc/construction/plan.md` — architecture + task breakdown + **sprint contract**
