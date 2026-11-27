@@ -12,7 +12,8 @@ gates are written as invariants and your `project.yml` decides which apply.
 
 [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) ·
 [Guardrails in depth](docs/guardrails.md) · [Repo setup](docs/repo-setup.md) ·
-[Response contract](docs/response-contract.md)
+[Response contract](docs/response-contract.md) ·
+[Decision protocol](docs/decision-protocol.md)
 
 ---
 
